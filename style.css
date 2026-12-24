@@ -1,0 +1,25 @@
+:root { --brand: #15803d; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f5f7f5; color: #1c2b21; }
+header { position: sticky; top: 0; display: flex; justify-content: space-between; align-items: center;
+         padding: 8px 20px; background: #fff; box-shadow: 0 1px 6px rgb(0 0 0 / .08); }
+header h1 { margin: 0; color: var(--brand); }
+main { max-width: 900px; margin: auto; padding: 20px; }
+.filters { display: flex; gap: 8px; margin-bottom: 16px; }
+.filters input { flex: 1; }
+input, select { padding: 9px; border: 1px solid #ccd5ce; border-radius: 8px; font: inherit; }
+button { padding: 9px 14px; border: 0; border-radius: 8px; background: var(--brand); color: #fff; cursor: pointer; }
+button:disabled { opacity: .5; }
+button.plain { background: #e5e9e6; color: #1c2b21; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
+.card { display: flex; flex-direction: column; gap: 8px; padding: 16px; background: #fff; border-radius: 14px;
+        transition: transform .2s, box-shadow .2s; }
+.card:hover { transform: translateY(-4px); box-shadow: 0 8px 20px rgb(0 0 0 / .1); }
+.card h3 { margin: 0; }
+.icon { font-size: 3.5rem; text-align: center; }
+dialog { width: min(440px, 92vw); border: 0; border-radius: 16px; padding: 20px; }
+dialog::backdrop { background: rgb(0 0 0 / .4); }
+progress { width: 100%; accent-color: var(--brand); }
+.line { display: flex; align-items: center; gap: 8px; margin: 10px 0; }
+.line span { flex: 1; }
+@media (prefers-reduced-motion: reduce) { .card { transition: none; } }
